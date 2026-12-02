@@ -153,6 +153,29 @@ void mouse(int botao, int estado, int mouseX, int mouseY){ // Função para lida
     }
 }
 
+void finalizarJogo(void) {
+
+    if (jogo.jogoEncerrado) {
+        return;
+    }
+
+    jogo.jogoEncerrado = 1;
+
+    ranking_inserir(&jogo.ranking,
+                   jogo.nomeJogador,
+                   jogo.pontuacao);
+
+    ranking_salvar(&jogo.ranking, "ranking.txt");
+
+    ranking_exibir(&jogo.ranking);
+
+    snprintf(jogo.Texto, sizeof(jogo.Texto),
+             "FIM DE JOGO | Score: %02d | Clique esquerdo para reiniciar",
+             jogo.pontuacao);
+
+    glutSetWindowTitle(jogo.Texto);
+}
+
 
 
 void atualizar(int valor) { // Função para atualizar o jogo a cada intervalo de tempo
@@ -163,36 +186,31 @@ void atualizar(int valor) { // Função para atualizar o jogo a cada intervalo d
         jogo.crescer = 0;
         jogo.direcaoAlterada = 0; // Reseta a variável direcaoAlterada para permitir que a direção seja alterada novamente
 
-        if(jogo.cobra.tamanho >= MAX_SEGMENTOS){ // Verifica se a cobra atingiu o tamanho máximo
-            jogo.jogoEncerrado = 1; // Indica que o jogo foi encerrado devido a atingir o tamanho máximo
-            snprintf(jogo.Texto, sizeof(jogo.Texto), "FIM DE JOGO | Score: %02d | Pressione o botao esquerdo do mouse para reiniciar", jogo.pontuacao);
-            glutSetWindowTitle(jogo.Texto);
+        if (jogo.cobra.tamanho >= MAX_SEGMENTOS) {
+
+            finalizarJogo();
 
             glutPostRedisplay();
-            glutTimerFunc(jogo.intervalo, atualizar, 0); // Chama a função atualizar novamente após o intervalo definido
-            
-            return; // Sai da função para evitar que o jogo continue atualizando
+            glutTimerFunc(jogo.intervalo, atualizar, 0);
 
+        return;
+    
         }
 
         for (int i = 1; i < jogo.cobra.tamanho; i++) { // Verifica se a cabeça da cobra colidiu com algum segmento do corpo
-            if (jogo.cobra.x[0] == jogo.cobra.x[i] && jogo.cobra.y[0] == jogo.cobra.y[i]) {
-                jogo.jogoEncerrado = 1;// Indica que o jogo foi encerrado devido a uma colisão com o próprio corpo da cobra
-                snprintf(jogo.Texto, sizeof(jogo.Texto), "FIM DE JOGO | Score: %02d | Pressione o botao esquerdo do mouse para reiniciar", jogo.pontuacao);
-                glutSetWindowTitle(jogo.Texto);
+            if (jogo.cobra.x[0] == jogo.cobra.x[i] &&
+                jogo.cobra.y[0] == jogo.cobra.y[i]) {
+
+                finalizarJogo();
                 break;
             }
         }
 
 
-        if (jogo.cobra.x[0] - RAIO < 0 ||  // Verifica se a cabeça da cobra colidiu com as bordas da tela
-            jogo.cobra.x[0] + RAIO > LARGURA ||
-            jogo.cobra.y[0] - RAIO < 0 ||
-            jogo.cobra.y[0] + RAIO > ALTURA) {
+        if (!jogo.jogoEncerrado && (jogo.cobra.x[0] - RAIO < 0 || jogo.cobra.x[0] + RAIO > LARGURA ||
+            jogo.cobra.y[0] - RAIO < 0 || jogo.cobra.y[0] + RAIO > ALTURA)) {
 
-            jogo.jogoEncerrado = 1; // Indica que o jogo foi encerrado devido a uma colisão com as bordas da tela
-            snprintf(jogo.Texto, sizeof(jogo.Texto), "FIM DE JOGO | Score: %02d | Pressione o botao esquerdo do mouse para reiniciar", jogo.pontuacao);
-            glutSetWindowTitle(jogo.Texto);
+            finalizarJogo();
         }
 
          if (!jogo.jogoEncerrado && jogo.cobra.x[0] == jogo.macaX && jogo.cobra.y[0] == jogo.macaY){ // Verifica se a cabeça da cobra colidiu com a maçã
@@ -287,7 +305,10 @@ int main(int argc, char **argv) { // Função principal
     printf("Bem-vindo ao Jogo da Cobra!\n");
 
     solicitarNome(jogo.nomeJogador, sizeof(jogo.nomeJogador)); // Solicita o nome do jogador
+
     jogo.dificuldade = solicitarDificuldade(); // Solicita a dificuldade do jogo
+
+    ranking_carregar(&jogo.ranking, "ranking.txt"); // Carrega o ranking do arquivo ranking.txt
 
     iniciarJogo(); // Inicializa o jogo
 

@@ -3,10 +3,12 @@
 
 #include "cobra.h"
 #include "config.h"
+#include "ranking.h"
 
 typedef struct {
     Cobra cobra; // inclui a estrutura criada em cobra.h
     Config config; // inclui a estrutura de configuração
+    Ranking ranking; // inclui a estrutura de ranking
 
     char nomeJogador[50]; // nome do jogador
     int dificuldade; // dificuldade do jogo
