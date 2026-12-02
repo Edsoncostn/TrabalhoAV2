@@ -3,7 +3,7 @@
 
 Config carregarConfig(const char *caminho){
 
-    Config config = {120} // Define a velocidade inicial padrão como 120
+    Config config = {120}; // Define a velocidade inicial padrão como 120
 
     FILE *arquivo = fopen(caminho, "r"); // Abre o arquivo de configuração para leitura
 
