@@ -1,0 +1,5 @@
+300;Baiano
+80;Edson
+30;FAh
+0;Baiano
+0;Edson

@@ -16,7 +16,9 @@
 Compilar com GCC e FreeGLUT:
 
 ```bash
-gcc main.c cobra.c -o Snake.exe -Wall -std=c99 -lfreeglut -lopengl32 -lglu32
+cd trabalho-av2
+gcc -std=c99 -Wall -Wextra main.c cobra.c config.c menu.c ranking.c -o Snake.exe -lfreeglut -lopengl32 -lglu32
+.\Snake.exe
 ```
 
 ## Como jogar
