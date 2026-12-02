@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
+#include "menu.h"
 
 #define LARGURA 600.0f
 #define ALTURA 600.0f
@@ -101,6 +102,8 @@ void gerarMaca(){ // Função para gerar a posição da maçã de forma aleatór
 }
 
 void iniciarJogo(){
+    
+
 
     cobra_iniciar(&jogo.cobra); // Inicializa a cobra
 
@@ -117,6 +120,20 @@ void iniciarJogo(){
     jogo.direcaoAlterada = 0; // permite que a direção seja alterada na próxima atualização
 
     jogo.intervalo = jogo.config.velocidadeInicial; // Inicializa o intervalo de atualização do jogo com a velocidade inicial definida na configuração
+
+    if(jogo.dificuldade == 1){
+
+        jogo.intervalo += 40; // Dificuldade fácil: aumenta o intervalo de atualização do jogo, tornando-o mais lento
+
+
+    }else if(jogo.dificuldade == 3){
+
+        jogo.intervalo -= 40; // Dificuldade difícil: diminui o intervalo de atualização do jogo, tornando-o mais rápido
+
+        if(jogo.intervalo < 50){ // Garante que o intervalo não seja menor que 50, para evitar que o jogo fique muito rápido
+            jogo.intervalo = 50;
+        }
+    }
 
     jogo.macasComidas = 0; // Inicializa o contador de maçãs comidas como 0
 
@@ -266,6 +283,11 @@ void reshape(int novaLargura, int novaAltura) { // Função para lidar com event
 int main(int argc, char **argv) { // Função principal
 
     jogo.config = carregarConfig("config.txt"); // Carrega a configuração do arquivo config.txt
+
+    printf("Bem-vindo ao Jogo da Cobra!\n");
+
+    solicitarNome(jogo.nomeJogador, sizeof(jogo.nomeJogador)); // Solicita o nome do jogador
+    jogo.dificuldade = solicitarDificuldade(); // Solicita a dificuldade do jogo
 
     iniciarJogo(); // Inicializa o jogo
 

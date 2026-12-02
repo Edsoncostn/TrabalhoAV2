@@ -8,6 +8,9 @@ typedef struct {
     Cobra cobra; // inclui a estrutura criada em cobra.h
     Config config; // inclui a estrutura de configuração
 
+    char nomeJogador[50]; // nome do jogador
+    int dificuldade; // dificuldade do jogo
+
     float macaX; // coordenada X da maçã
     float macaY;  // coordenada Y da maçã
 
