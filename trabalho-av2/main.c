@@ -116,7 +116,8 @@ void iniciarJogo(){
     jogo.crescer = 0; // Inicializa a variável crescer como 0 (não crescer)
     jogo.direcaoAlterada = 0; // permite que a direção seja alterada na próxima atualização
 
-    jogo.intervalo = 120; // Define o intervalo inicial de atualização do jogo em milissegundos
+    jogo.intervalo = jogo.config.velocidadeInicial; // Inicializa o intervalo de atualização do jogo com a velocidade inicial definida na configuração
+
     jogo.macasComidas = 0; // Inicializa o contador de maçãs comidas como 0
 
 }
@@ -264,6 +265,8 @@ void reshape(int novaLargura, int novaAltura) { // Função para lidar com event
 
 int main(int argc, char **argv) { // Função principal
 
+    jogo.config = carregarConfig("config.txt"); // Carrega a configuração do arquivo config.txt
+
     iniciarJogo(); // Inicializa o jogo
 
     glutInit(&argc, argv);
@@ -285,7 +288,7 @@ int main(int argc, char **argv) { // Função principal
     glutKeyboardFunc(teclado);
     glutMouseFunc(mouse);
 
-    glutTimerFunc(120, atualizar, 0); // Define a função de atualização para ser chamada
+    glutTimerFunc(jogo.intervalo, atualizar, 0); // Define a função de atualização para ser chamada
 
     srand((unsigned int)time(NULL)); // Inicializa a semente para a geração de números aleatórios
 

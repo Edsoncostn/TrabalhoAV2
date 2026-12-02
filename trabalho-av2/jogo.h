@@ -2,9 +2,11 @@
 #define JOGO_H
 
 #include "cobra.h"
+#include "config.h"
 
 typedef struct {
     Cobra cobra; // inclui a estrutura criada em cobra.h
+    Config config; // inclui a estrutura de configuração
 
     float macaX; // coordenada X da maçã
     float macaY;  // coordenada Y da maçã
