@@ -234,6 +234,9 @@ void atualizar(int valor) { // Função para atualizar o jogo a cada intervalo d
 
             if(jogo.macasComidas % 5 == 0 && jogo.intervalo > 50){ // A cada 5 maçãs comidas, diminui o intervalo de atualização do jogo, tornando-o mais rápido
                 jogo.intervalo -= 10;
+                if (jogo.intervalo < 50) {
+                    jogo.intervalo = 50;
+                }
                 printf("Intervalo: %d\n", jogo.intervalo);
             }
 
