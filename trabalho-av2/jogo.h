@@ -16,6 +16,8 @@ typedef struct {
     float macaX; // coordenada X da maçã
     float macaY;  // coordenada Y da maçã
 
+    int macaBonus; // indica se a maçã é bônus ou não
+
     int pontuacao;  // Pontuação do jogador
     int crescer; // define se deve ou não crescer
     int jogoIniciado; // Indica se o jogo foi iniciado

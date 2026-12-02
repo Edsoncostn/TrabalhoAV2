@@ -38,7 +38,11 @@ void display() {
         glEnd();
     }
 
-    glColor3f(1.0f, 0.0f, 0.0f);
+    if (jogo.macaBonus) {
+        glColor3f(1.0f, 0.8f, 0.0f); // Dourado
+    } else {
+        glColor3f(1.0f, 0.0f, 0.0f); // Vermelho
+    }
 
     glBegin(GL_QUADS); // Desenha a maçã
 
@@ -118,6 +122,8 @@ void iniciarJogo(){
     jogo.pontuacao = 0;
     jogo.crescer = 0; // Inicializa a variável crescer como 0 (não crescer)
     jogo.direcaoAlterada = 0; // permite que a direção seja alterada na próxima atualização
+
+    jogo.macaBonus = 0; // Inicializa a variável macaBonus como 0 (maçã não bônus)
 
     jogo.intervalo = jogo.config.velocidadeInicial; // Inicializa o intervalo de atualização do jogo com a velocidade inicial definida na configuração
 
@@ -216,9 +222,15 @@ void atualizar(int valor) { // Função para atualizar o jogo a cada intervalo d
          if (!jogo.jogoEncerrado && jogo.cobra.x[0] == jogo.macaX && jogo.cobra.y[0] == jogo.macaY){ // Verifica se a cabeça da cobra colidiu com a maçã
             
             
-            jogo.crescer = 1; // Indica que a cobra deve crescer no próximo movimento
-            jogo.pontuacao += 10; // Incrementa a pontuação em 10 pontos
-            jogo.macasComidas++; // Incrementa o contador de maçãs comidas
+            jogo.crescer = 1;
+
+            if (jogo.macaBonus) { // Verifica se a maçã é bônus e adiciona 25 pontos à pontuação do jogador
+                jogo.pontuacao += 25;
+            } else {
+                jogo.pontuacao += 10;
+            }
+
+                jogo.macasComidas++;
 
             if(jogo.macasComidas % 5 == 0 && jogo.intervalo > 50){ // A cada 5 maçãs comidas, diminui o intervalo de atualização do jogo, tornando-o mais rápido
                 jogo.intervalo -= 10;
@@ -226,6 +238,7 @@ void atualizar(int valor) { // Função para atualizar o jogo a cada intervalo d
             }
 
             gerarMaca(); // Gera uma nova posição para a maçã
+            jogo.macaBonus = (jogo.macasComidas % 3 == 0); // A cada 3 maçãs comidas, a próxima maçã será bônus
             snprintf(jogo.Texto, sizeof(jogo.Texto), "Jogo da Cobra | Score: %02d | Pressione P para pausar e ESC para sair", jogo.pontuacao);
             glutSetWindowTitle(jogo.Texto);
         }
