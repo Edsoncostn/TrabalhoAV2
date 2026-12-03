@@ -22,142 +22,129 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 8 0 obj
-<< /Length 3420 >>
+<< /Length 3223 >>
 stream
-0.07 0.15 0.26 rg 0 735 595 107 re f
-0.04 0.62 0.69 rg 0 732 595 3 re f
-1 1 1 rg BT /F2 23 Tf 1 0 0 1 48 791 Tm (RELATORIO TECNICO) Tj ET
-0.82 0.90 0.94 rg BT /F1 10 Tf 1 0 0 1 48 766 Tm (Jogo da Cobra \(Snake\) - Implementacao em C com FreeGLUT) Tj ET
-0.78 0.82 0.86 rg 48 37 499 0.7 re f
-0.46 0.51 0.57 rg BT /F1 8 Tf 1 0 0 1 48 22 Tm (Engenharia de Computacao  |  Trabalho AV2  |  02/12/2026) Tj ET
-0.46 0.51 0.57 rg BT /F2 8 Tf 1 0 0 1 526 22 Tm (1/3) Tj ET
-0.12 0.17 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48 696 Tm (Estudante: Edson Costa das Neves) Tj ET
-0.12 0.17 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48 677 Tm (Matricula: 202503673004) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.5 Tf 1 0 0 1 48 658 Tm (Ambiente: Windows 11, VS Code, GCC e FreeGLUT) Tj ET
-0.82 0.85 0.89 rg 48 629 499 0.7 re f
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 606 Tm (1. Objetivo e funcionamento) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 584 Tm (O projeto implementa uma versao grafica do jogo Snake. O jogador controla uma cobra em uma grade,) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 570 Tm (coleta comidas para pontuar e crescer e evita colisoes com paredes e com o proprio corpo. A) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 556 Tm (aplicacao combina renderizacao grafica, teclado, mouse, menu no console, validacao de entradas e) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 542 Tm (persistencia em arquivos de texto.) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 516 Tm (2. Personalizacao e parametros) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 494 Tm (A=0, B=0 e C=4: grade de 20 x 20 casas \(400 celulas\), janela de 600 x 600 pixels, deslocamento por) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 480 Tm (casa de 30 pixels, cobra verde com tres segmentos iniciais, 10 pontos por comida comum e) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 466 Tm (intervalo-base de 120 ms. A velocidade pode ser configurada por arquivo.) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 440 Tm (3. Arquitetura e organizacao modular) Tj ET
-0.94 0.96 0.97 rg 48 410 499 24 re f
-0.08 0.27 0.36 rg BT /F2 9.4 Tf 1 0 0 1 59 418 Tm (menu.c / menu.h) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 218 418 Tm (Solicita e valida nome e dificuldade.) Tj ET
-0.96 0.97 0.98 rg 48 381 499 24 re f
-0.08 0.27 0.36 rg BT /F2 9.4 Tf 1 0 0 1 59 389 Tm (config.c / config.h) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 218 389 Tm (Le configuracao de config.txt.) Tj ET
-0.94 0.96 0.97 rg 48 352 499 24 re f
-0.08 0.27 0.36 rg BT /F2 9.4 Tf 1 0 0 1 59 360 Tm (cobra.c / cobra.h) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 218 360 Tm (Controla segmentos, direcao e movimento.) Tj ET
-0.96 0.97 0.98 rg 48 323 499 24 re f
-0.08 0.27 0.36 rg BT /F2 9.4 Tf 1 0 0 1 59 331 Tm (main.c / jogo.h) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 218 331 Tm (Gerencia estado, eventos, desenho e regras.) Tj ET
-0.94 0.96 0.97 rg 48 294 499 24 re f
-0.08 0.27 0.36 rg BT /F2 9.4 Tf 1 0 0 1 59 302 Tm (ranking.c / ranking.h) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 218 302 Tm (Mantem Top 5 e persiste ranking.txt.) Tj ET
-0.04 0.30 0.45 rg BT /F2 10.5 Tf 1 0 0 1 48 263 Tm (Fluxo de execucao) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 245 Tm (Menu -> configuracao -> inicializacao -> eventos FreeGLUT -> movimento e colisoes -> pontos ->) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 231 Tm (encerramento -> ranking salvo em arquivo.) Tj ET
+BT /F2 15.5 Tf 1 0 0 1 62 781 Tm (RELATORIO TECNICO - JOGO DA COBRA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 62 758 Tm (Relatorio academico - 02 de dezembro de 2026) Tj ET
+0.5 w 62 738 m 535 738 l S
+BT /F1 10.7 Tf 1 0 0 1 62 710 Tm (Aluno: Edson Costa das Neves | Matricula: 202503673004) Tj ET
+BT /F1 10.4 Tf 1 0 0 1 62 693 Tm (Linguagem: C \(C99\) | Interface grafica: FreeGLUT / OpenGL) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 660 Tm (1. Objetivo) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 639 Tm (Este trabalho apresenta o desenvolvimento de uma versao do jogo Snake em linguagem C. O) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 624 Tm (objetivo e controlar uma cobra em uma grade, coletar comidas para aumentar a pontuacao e) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 609 Tm (evitar colisoes com as paredes ou com o proprio corpo. O programa inclui menu inicial, tres) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 594 Tm (dificuldades, ranking persistente e uma extensao com aceleracao progressiva e comida bonus.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 566 Tm (2. Organizacao do codigo) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 545 Tm (O projeto foi dividido em arquivos de acordo com as responsabilidades de cada parte do) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 530 Tm (programa:) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 507 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 507 Tm (main.c: controla a janela, os eventos do teclado e do mouse, o desenho e a logica da) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 492 Tm (partida.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 474 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 474 Tm (jogo.h: define a estrutura que reune o estado do jogo e os dados de configuracao e) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 459 Tm (ranking.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 441 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 441 Tm (cobra.c e cobra.h: implementam os segmentos, a inicializacao e a movimentacao da cobra.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 423 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 423 Tm (menu.c e menu.h: solicitam e validam o nome do jogador e a dificuldade.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 405 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 405 Tm (config.c e config.h: leem a velocidade inicial em config.txt.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 387 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 387 Tm (ranking.c e ranking.h: organizam os cinco melhores resultados e leem e salvam ranking.txt.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 364 Tm (3. Fluxo geral) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 343 Tm (Menu inicial -> leitura das configuracoes -> inicializacao da partida -> eventos FreeGLUT ->) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 328 Tm (movimentacao e colisao -> pontuacao -> encerramento -> atualizacao do ranking.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 300 Tm (4. Personalizacao) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 279 Tm (A personalizacao A = 0, B = 0 e C = 4 define uma grade de 20 x 20 casas, com janela de 600 x) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 264 Tm (600 pixels e deslocamento de 30 pixels por movimento. A cobra e verde, inicia com tres) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 249 Tm (segmentos e cada comida comum vale 10 pontos. O intervalo-base de movimentacao e 120 ms.) Tj ET
+0.4 w 62 55 m 535 55 l S
+BT /F1 8.5 Tf 1 0 0 1 62 39 Tm (Trabalho AV2 | Engenharia de Computacao) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 460 39 Tm (Pagina 1 de 3) Tj ET
 endstream
 endobj
 9 0 obj
-<< /Length 3935 >>
+<< /Length 3449 >>
 stream
-0.07 0.15 0.26 rg 0 735 595 107 re f
-0.04 0.62 0.69 rg 0 732 595 3 re f
-1 1 1 rg BT /F2 23 Tf 1 0 0 1 48 791 Tm (IMPLEMENTACAO E DECISOES) Tj ET
-0.82 0.90 0.94 rg BT /F1 10 Tf 1 0 0 1 48 766 Tm (Mecanicas, justificativas e entrada/saida) Tj ET
-0.78 0.82 0.86 rg 48 37 499 0.7 re f
-0.46 0.51 0.57 rg BT /F1 8 Tf 1 0 0 1 48 22 Tm (Engenharia de Computacao  |  Trabalho AV2  |  02/12/2026) Tj ET
-0.46 0.51 0.57 rg BT /F2 8 Tf 1 0 0 1 526 22 Tm (2/3) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 693 Tm (4. Mecanicas implementadas) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 671 Tm (Movimento e eventos: as setas mudam a direcao, a tecla P alterna a pausa, ESC encerra o programa e) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 657 Tm (o clique esquerdo reinicia apos uma derrota. O movimento e periodico por temporizador FreeGLUT. A) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 643 Tm (inversao imediata de sentido e bloqueada.) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 624 Tm (Menu e dificuldades: o console solicita nome e escolha numerica 1, 2 ou 3, com validacao. O modo) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 610 Tm (facil adiciona 40 ms ao intervalo-base; o dificil subtrai 40 ms, mantendo o minimo de 50 ms.) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 591 Tm (Extensao B: a cada cinco comidas consumidas, o intervalo diminui 10 ms, com minimo de 50 ms. Depois) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 577 Tm (de cada grupo de tres comidas consumidas, a comida seguinte e dourada e vale 25 pontos, em vez de) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 563 Tm (10. A comida bonus substitui a comum naquele momento.) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 544 Tm (Ranking Top 5: ao terminar uma partida, a pontuacao e inserida em ordem decrescente, limitada aos) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 530 Tm (cinco melhores resultados, gravada em ranking.txt e exibida no console. O ranking e restaurado ao) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 516 Tm (iniciar o programa.) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 487 Tm (5. Decisoes de projeto e justificativas) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 465 Tm (Decisao 1 - Modularizar por responsabilidade. A cobra concentra a movimentacao, o menu valida) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 451 Tm (entradas, a configuracao trata arquivos, o ranking concentra classificacao e persistencia e main) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 437 Tm (coordena os eventos. Isso melhora legibilidade e manutencao.) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 418 Tm (Decisao 2 - Usar um vetor limitado e arquivo de texto no Top 5. Como apenas cinco resultados sao) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 404 Tm (necessarios, essa abordagem e simples e dispensa banco de dados. A insercao ordenada desloca) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 390 Tm (registros inferiores e a gravacao usa fprintf.) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 371 Tm (Decisao 3 - Bonus periodico em vez de probabilistico. A quarta, setima e decima comidas sao) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 357 Tm (especiais. Isso permite demonstrar e testar a funcionalidade de forma previsivel, mantendo a) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 343 Tm (progressao de dificuldade.) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 314 Tm (6. Configuracao e persistencia) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 292 Tm (O programa procura config.txt no diretorio de execucao e adota 120 ms quando a configuracao esta) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 278 Tm (ausente ou invalida. O ranking usa o mesmo diretorio e o formato pontos;nome. A leitura usa fopen,) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.3 Tf 1 0 0 1 48 264 Tm (fgets e sscanf; a escrita usa fopen, fprintf e fclose, com verificacoes de abertura.) Tj ET
+BT /F2 15.5 Tf 1 0 0 1 62 781 Tm (RELATORIO TECNICO - JOGO DA COBRA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 62 758 Tm (Estrutura, funcionalidades e decisoes de projeto) Tj ET
+0.5 w 62 738 m 535 738 l S
+BT /F2 11.7 Tf 1 0 0 1 62 705 Tm (5. Funcionalidades implementadas) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 684 Tm (Menu inicial: o jogador informa seu nome e seleciona a dificuldade 1 \(facil\), 2 \(normal\) ou 3) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 669 Tm (\(dificil\). Entradas vazias, nomes excessivamente longos e opcoes invalidas sao rejeitadas.) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 646 Tm (Movimentacao e regras: as setas controlam a direcao da cobra, mas a inversao imediata e) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 631 Tm (bloqueada. A tecla P pausa ou retoma a partida, ESC encerra o aplicativo e o clique esquerdo) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 616 Tm (reinicia apos o fim do jogo.) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 593 Tm (Extensao B: a velocidade aumenta a cada cinco comidas consumidas, reduzindo o intervalo entre) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 578 Tm (os movimentos em 10 ms, respeitando o minimo de 50 ms. Depois de tres comidas consumidas, a) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 563 Tm (proxima comida e dourada e vale 25 pontos, em vez dos 10 pontos habituais.) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 540 Tm (Ranking: o programa carrega ate cinco resultados ao iniciar. Ao fim de cada partida, a nova) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 525 Tm (pontuacao e inserida na posicao correta, os resultados sao salvos no arquivo de texto e o Top) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 510 Tm (5 e mostrado no console.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 482 Tm (6. Decisoes tecnicas) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 461 Tm (Decisao 1 - Separacao em modulos: optou-se por separar movimentacao, menu, configuracao,) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 446 Tm (ranking e ciclo principal. Isso facilita a leitura, a localizacao de erros e a alteracao de) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 431 Tm (funcionalidades sem aumentar desnecessariamente a funcao main.) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 408 Tm (Decisao 2 - Ranking em arquivo de texto: como apenas cinco resultados precisam ser) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 393 Tm (armazenados, foi utilizado um vetor ordenado e um arquivo simples, evitando a complexidade de) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 378 Tm (um banco de dados. Os dados podem ser carregados e salvos por funcoes da biblioteca padrao de) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 363 Tm (C.) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 340 Tm (Decisao adicional - Bonus previsivel: a comida especial aparece em intervalos definidos, em) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 325 Tm (vez de depender de sorte. Isso torna a funcionalidade mais facil de verificar durante os) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 310 Tm (testes.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 282 Tm (7. Arquivos utilizados) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 261 Tm (O arquivo config.txt permite configurar a velocidade inicial com o formato) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 246 Tm (velocidade_inicial=120. Quando ele esta ausente ou invalido, o programa utiliza o valor) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 231 Tm (padrao. O arquivo ranking.txt e criado pelo proprio jogo e registra as pontuacoes no formato) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 216 Tm (pontos;nome.) Tj ET
+0.4 w 62 55 m 535 55 l S
+BT /F1 8.5 Tf 1 0 0 1 62 39 Tm (Trabalho AV2 | Engenharia de Computacao) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 460 39 Tm (Pagina 2 de 3) Tj ET
 endstream
 endobj
 10 0 obj
-<< /Length 4451 >>
+<< /Length 3557 >>
 stream
-0.07 0.15 0.26 rg 0 735 595 107 re f
-0.04 0.62 0.69 rg 0 732 595 3 re f
-1 1 1 rg BT /F2 23 Tf 1 0 0 1 48 791 Tm (TESTES E REFERENCIAS) Tj ET
-0.82 0.90 0.94 rg BT /F1 10 Tf 1 0 0 1 48 766 Tm (Verificacoes recomendadas, limitacoes e ferramentas) Tj ET
-0.78 0.82 0.86 rg 48 37 499 0.7 re f
-0.46 0.51 0.57 rg BT /F1 8 Tf 1 0 0 1 48 22 Tm (Engenharia de Computacao  |  Trabalho AV2  |  02/12/2026) Tj ET
-0.46 0.51 0.57 rg BT /F2 8 Tf 1 0 0 1 526 22 Tm (3/3) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 694 Tm (7. Plano de testes) Tj ET
-0.08 0.29 0.4 rg 48 665 499 27 re f
-1 1 1 rg BT /F2 9.7 Tf 1 0 0 1 58 673 Tm (Cenario) Tj ET
-1 1 1 rg BT /F2 9.7 Tf 1 0 0 1 294 673 Tm (Resultado esperado) Tj ET
-0.94 0.96 0.98 rg 48 632 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 642 Tm (Nome vazio, so espacos ou longo) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 642 Tm (Entrada rejeitada; solicitacao repetida) Tj ET
-0.97 0.98 0.99 rg 48 602 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 612 Tm (Dificuldade 0, 4 ou letras) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 612 Tm (Somente opcoes 1, 2 ou 3) Tj ET
-0.94 0.96 0.98 rg 48 572 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 582 Tm (config.txt ausente ou invalido) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 582 Tm (Utiliza intervalo padrao de 120 ms) Tj ET
-0.97 0.98 0.99 rg 48 542 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 552 Tm (Tres comidas comuns consumidas) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 552 Tm (Proxima comida dourada, com 25 pontos) Tj ET
-0.94 0.96 0.98 rg 48 512 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 522 Tm (Cinco comidas consumidas) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 522 Tm (Intervalo diminui 10 ms) Tj ET
-0.97 0.98 0.99 rg 48 482 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 492 Tm (Colisao com parede ou corpo) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 492 Tm (Fim de jogo e ranking salvo uma vez) Tj ET
-0.94 0.96 0.98 rg 48 452 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 462 Tm (Reabrir o jogo) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 462 Tm (Top 5 recuperado de ranking.txt) Tj ET
-0.97 0.98 0.99 rg 48 422 499 29 re f
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 58 432 Tm (Clique esquerdo apos Game Over) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.4 Tf 1 0 0 1 294 432 Tm (Nova partida com zero ponto e bonus zerado) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.9 Tf 1 0 0 1 48 387 Tm (Esta tabela descreve testes que devem ser conferidos no Windows antes da entrega. A revisao) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.9 Tf 1 0 0 1 48 374 Tm (documental nao substitui a execucao e verificacao local do programa.) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 346 Tm (8. Limitacoes e dificuldades) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 48 324 Tm (A janela FreeGLUT precisa receber foco para reconhecer as setas depois das perguntas no console. Os) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 48 310 Tm (dados sao armazenados em arquivos locais e o jogo nao oferece interface grafica para editar o) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 48 296 Tm (ranking. Os caminhos de arquivo dependem da pasta de execucao.) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 273 Tm (9. Compilacao e execucao) Tj ET
-0.94 0.96 0.98 rg 48 197 499 65 re f
-0.11 0.20 0.27 rg BT /F2 9.2 Tf 1 0 0 1 58 247 Tm (gcc -std=c99 -Wall -Wextra main.c cobra.c config.c) Tj ET
-0.11 0.20 0.27 rg BT /F2 9.1 Tf 1 0 0 1 58 231 Tm (menu.c ranking.c -o Snake.exe -lfreeglut -lopengl32 -lglu32) Tj ET
-0.12 0.17 0.24 rg BT /F1 9.1 Tf 1 0 0 1 58 211 Tm (Executar no terminal em trabalho-av2: .\\Snake.exe) Tj ET
-0.04 0.30 0.45 rg BT /F2 12 Tf 1 0 0 1 48 169 Tm (10. Referencias e uso de IA) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.8 Tf 1 0 0 1 48 147 Tm (Documentacao da biblioteca FreeGLUT e da API OpenGL; documentacao do GCC; biblioteca padrao da) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.8 Tf 1 0 0 1 48 134.5 Tm (linguagem C, especialmente E/S de arquivos; Git e GitHub para versionamento. ChatGPT \(OpenAI\) foi) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.8 Tf 1 0 0 1 48 122 Tm (utilizado como apoio no planejamento, explicacao, modularizacao, revisao de codigo e documentacao.) Tj ET
-0.12 0.17 0.24 rg BT /F1 8.8 Tf 1 0 0 1 48 109.5 Tm (Os testes locais devem ser validados pelo estudante.) Tj ET
-0.07 0.36 0.51 rg BT /F2 8.6 Tf 1 0 0 1 48 91 Tm (Repositorio: https://github.com/Edsoncostn/TrabalhoAV2) Tj ET
+BT /F2 15.5 Tf 1 0 0 1 62 781 Tm (RELATORIO TECNICO - JOGO DA COBRA) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 62 758 Tm (Testes realizados, limitacoes e referencias) Tj ET
+0.5 w 62 738 m 535 738 l S
+BT /F2 11.7 Tf 1 0 0 1 62 705 Tm (8. Testes realizados) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 684 Tm (O jogo foi executado e validado manualmente durante o desenvolvimento. Foram verificadas as) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 669 Tm (funcionalidades de entrada, movimentacao, pontuacao e persistencia, incluindo:) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 646 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 646 Tm (Solicitacao do nome e da dificuldade pelo console, com validacao das entradas.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 628 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 628 Tm (Controle da cobra pelas setas com a janela do FreeGLUT em foco.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 610 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 610 Tm (Crescimento e aumento de pontuacao ao consumir comidas normais.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 592 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 592 Tm (Aparecimento da comida bonus dourada e atribuicao de 25 pontos.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 574 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 574 Tm (Aceleracao progressiva e respeito ao intervalo minimo de 50 ms.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 556 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 556 Tm (Encerramento por colisao, exibicao do Top 5 e gravacao do ranking.) Tj ET
+BT /F2 10.4 Tf 1 0 0 1 70 538 Tm (-) Tj ET
+BT /F1 10.2 Tf 1 0 0 1 85 538 Tm (Reinicio de uma partida apos o fim de jogo.) Tj ET
+BT /F1 10 Tf 1 0 0 1 62 520 Tm (A validacao foi manual, sem a utilizacao de um framework de testes automatizados.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 488 Tm (9. Dificuldades e limitacoes) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 467 Tm (Durante a integracao do menu em console com a janela grafica, foi necessario garantir que a) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 452 Tm (janela do FreeGLUT estivesse em foco para receber as setas do teclado. O jogo utiliza arquivos) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 437 Tm (locais e depende do diretorio de execucao para localizar config.txt e ranking.txt. A interface) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 422 Tm (foi desenvolvida para compilacao com GCC e FreeGLUT no Windows.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 394 Tm (10. Conclusao) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 373 Tm (A entrega reune o jogo da cobra com controle por teclado, dificuldades, crescimento,) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 358 Tm (pontuacao, leitura e escrita de arquivos, ranking persistente e uma mecanica extra de comida) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 343 Tm (bonus. A separacao em modulos permitiu organizar as funcionalidades do projeto e facilitar a) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 328 Tm (manutencao do codigo.) Tj ET
+BT /F2 11.7 Tf 1 0 0 1 62 300 Tm (11. Referencias e uso de inteligencia artificial) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 279 Tm (Foram consultados materiais de referencia da linguagem C, das bibliotecas FreeGLUT/OpenGL, do) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 264 Tm (compilador GCC e dos comandos de Git e GitHub. O ChatGPT \(OpenAI\) foi utilizado como apoio) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 249 Tm (para explicacoes de sintaxe, organizacao em modulos, revisao de codigo e elaboracao da) Tj ET
+BT /F1 10.25 Tf 1 0 0 1 62 234 Tm (documentacao.) Tj ET
+BT /F1 10 Tf 1 0 0 1 62 211 Tm (Repositorio: https://github.com/Edsoncostn/TrabalhoAV2) Tj ET
+0.4 w 62 55 m 535 55 l S
+BT /F1 8.5 Tf 1 0 0 1 62 39 Tm (Trabalho AV2 | Engenharia de Computacao) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 460 39 Tm (Pagina 3 de 3) Tj ET
 endstream
 endobj
 xref
@@ -171,10 +158,10 @@ xref
 0000000542 00000 n 
 0000000639 00000 n 
 0000000741 00000 n 
-0000004212 00000 n 
-0000008198 00000 n 
+0000004015 00000 n 
+0000007515 00000 n 
 trailer
 << /Size 11 /Root 1 0 R >>
 startxref
-12701
+11124
 %%EOF
