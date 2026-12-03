@@ -98,4 +98,4 @@ Cada registro contém `pontos;nome`. São mantidos até cinco resultados, em ord
 
 ## Uso de IA
 
-O ChatGPT (OpenAI) foi usado como apoio para explicações de C, organização em módulos, revisão de código e documentação. As implementações foram integradas e testadas pelo estudante.
+O ChatGPT (OpenAI) foi usado como apoio para explicações de C, organização em módulos, revisão de código e documentação. As implementações foram integradas e testadas.
